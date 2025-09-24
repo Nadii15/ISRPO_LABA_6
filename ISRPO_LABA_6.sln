@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35828.75 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ISRPO_LABA_6", "ISRPO_LABA_6.csproj", "{2331FD1C-FA40-43CC-A161-DB65E0830F1E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2331FD1C-FA40-43CC-A161-DB65E0830F1E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2331FD1C-FA40-43CC-A161-DB65E0830F1E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2331FD1C-FA40-43CC-A161-DB65E0830F1E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2331FD1C-FA40-43CC-A161-DB65E0830F1E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6A430934-7AC3-4286-B589-5153DE9ED850}
+	EndGlobalSection
+EndGlobal
